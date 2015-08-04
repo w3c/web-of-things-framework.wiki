@@ -1,3 +1,5 @@
 _This will expand into a full description of the Web of Things Framework and the NodeJS implementation_
 
 The Internet of Things suffers from fragmentation with numerous non-interoperable platforms and data silos. The Web of Things seeks to address this by connecting IoT platforms via the Web, using an abstraction layer above the transport protocols, as no one protocol is a good fit to all situations. The starting point is the notion of "things" as virtual representations of physical or abstract entities, where the virtual representations are hosted on web servers.  Each "thing" has a declarative description in terms of its events, properties, actions and metadata. The description is formally based on W3C's resource description framework (RDF).
+
+![web of things servers and scripts](https://github.com/w3c/web-of-things-framework/blob/master/images/wot-arch.png)
